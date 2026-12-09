@@ -1,4 +1,3 @@
-
 package sorting;
 
 import java.util.ArrayList;
@@ -56,19 +55,19 @@ public class Census {
         return countPeople() - countMales();
     }
 
-    // Task 2: Sorting by age
+    // Task 2: Sorting by age (ascending)
     public void sortOnAge() {
-        // TODO: Complete in Issue #2
+        people.sort((p1, p2) -> Integer.compare(p1.getAge(), p2.getAge()));
     }
 
-    // Task 2: Sorting by height
+    // Task 2: Sorting by height (ascending)
     public void sortOnHeight() {
-        // TODO: Complete in Issue #2
+        people.sort((p1, p2) -> Integer.compare(p1.getHeight(), p2.getHeight()));
     }
 
-    // Task 2: Sorting by gender
+    // Task 2: Sorting by gender (false/female first, then true/male)
     public void sortOnGender() {
-        // TODO: Complete in Issue #2
+        people.sort((p1, p2) -> Boolean.compare(p1.isMale(), p2.isMale()));
     }
 
     @Override
